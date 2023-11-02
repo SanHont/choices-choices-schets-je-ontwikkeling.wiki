@@ -9,6 +9,6 @@ In deze tekening zie je mij precies een jaar later, wat ik belangrijk vind is da
 <img src="https://github.com/SanHont/choices-choices-schets-je-ontwikkeling/assets/112860052/e54aa52e-35d5-4bdf-81c0-6a5206579ef2" width="50%">
 
 ## Schets Nr.3
-Hoe ik deze situatie over een jaar ga bereiken heb ik hier in deze tekening gemaakt, de post-its zijn geplaats bij momenten waarop ik deze of wil gaan bereiken of aan wil gaan werken. Het is een lastig plan maar ik hoop dat ik het voor elkaar ga krijgen.
+Hoe ik deze situatie over een jaar ga bereiken heb ik hier in deze tekening gemaakt, de post-its zijn geplaats bij momenten waarop ik deze of wil gaan bereiken of aan wil gaan werken. Het is een lastig plan maar ik hoop dat ik het voor elkaar ga krijgen. Omdat het voor mij een lastig plan lijkt heb ik als titel "De missie" gekozen omdat ik dat typerend vind voor een soort pad waarmee jij een doel probeert te bereiken.
 
 <img src="https://github.com/SanHont/choices-choices-schets-je-ontwikkeling/assets/112860052/68330d91-b77e-4bbb-b160-b8bb56e9fbd8" width="50%">
