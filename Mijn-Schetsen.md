@@ -14,6 +14,6 @@ Hoe ik deze situatie over een jaar ga bereiken heb ik hier in deze tekening gema
 <img src="https://github.com/SanHont/choices-choices-schets-je-ontwikkeling/assets/112860052/68330d91-b77e-4bbb-b160-b8bb56e9fbd8" width="50%">
 
 ## Schets Nr.4
-
+Als metafoor heb ik gekozen voor een doolhof, waarvan ik de uitweg nog niet weet. Ik begon de opleiding met 0 kennis en FDND heeft mij geholpen om deze kennis eigen te maken waardoor ik de uitweg kon vinden. Nadat ik het doolhof ben ontvlucht heb ik genoeg kennis om in het vak gebied aan de slag te gaan en een baan te vinden.
 
 <img src="https://github.com/SanHont/choices-choices-schets-je-ontwikkeling/assets/112860052/2a57bc09-c539-4e8f-b999-09b45cd3f7ff" width="50%">
